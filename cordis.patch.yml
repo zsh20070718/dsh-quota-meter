@@ -1,0 +1,17 @@
+# Loader row for the quota meter.
+#
+# Two values must match YOUR relay before the plugin can read a quota:
+#   baseURL        root URL of an OpenAI-compatible LiteLLM proxy, e.g. http://127.0.0.1:4000/
+#   credentialRef  the DSH credential name that holds a virtual key, e.g. RELAY_API_KEY
+#
+# The credential is resolved through DSH's credentials service at each read, so the key
+# itself is never written here. See README.md for the rest of the settings.
+- insert:
+    - id: quota-meter
+      name: '@local/dsh-quota-meter'
+      config:
+        baseURL: 'http://localhost:4000/'
+        credentialRef: RELAY_API_KEY
+        refreshMs: 5000
+        cacheMs: 4000
+        timeoutMs: 8000

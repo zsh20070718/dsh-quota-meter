@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Daily quota meter",
+    "description": "Shows how much of the API relay's daily spending budget is used, as one compact bar below the message composer: the used percentage and the used amount, with the daily cap and reset time on hover. It adds one quota_status tool so the agent can report the same figures when you ask. It reads the relay's per-key budget with the API key already stored for this profile and never displays that key. It refreshes every 5 seconds while the page is open, pauses while the page is hidden, and is as fresh as the relay's own accounting. While the relay is unreachable or the key is missing, the bar reads as unavailable instead of failing. Turn the plugin off in Settings > Plugins to hide the bar and remove the tool."
+  }
+}
